@@ -23,8 +23,13 @@ Lee `Ruta:` en `contexto/00-perfil.md`. Si no está, pregúntale en una sola pre
 - **Ruta A:** cobra con Shopify Payments y vende en dólares. El mercado recomendado es **el latino en Estados Unidos, en español, más Latinoamérica hispana**, en la misma campaña. Cuéntale en 2 líneas por qué: en español hay muchísima menos competencia que en inglés, el anuncio cuesta menos de mostrar (CPM más bajo) y el cliente latino en Estados Unidos paga en dólares. Nunca Argentina, porque no deja entrar productos de China.
 - **Ruta B:** cobra con su pasarela local (Lane o Treli en Colombia). Vende **solo en su país y en su moneda**.
 
-## Paso 1 · El problema (una sola pregunta)
-Pregúntale: "¿Qué problema quieres resolver, o qué te interesa? Si no sabes, te propongo 3". Si no tiene, propón 3 problemas de **consumo diario** en salud y bienestar, cuidado personal o mascotas, cada uno en una línea, y deja que elija.
+## Paso 1 · Su brief y el problema
+En el taller, la persona hace primero su investigación a mano (8 minutos) y llena el **brief** en Google Docs: el problema, la keyword que crece, frases textuales de la gente y 3 anuncios de la competencia con más de 30 días activos.
+1. **Busca su brief** en `contexto/`: cualquier `.md`, `.docx` o `.pdf` que no sea una plantilla vacía (por ejemplo "Brief de investigación de mercado….md"). Si lo encuentras, léelo y úsalo como punto de partida: el problema ya está elegido y sus frases y anuncios cuentan como evidencia. Pregúntale solo lo que falte.
+2. Si no lo tiene en la carpeta, dile cómo: en Google Docs, Archivo › Descargar › Markdown (.md), y arrastrar el archivo a `mi-tienda/contexto/`. Si no puede, que pegue el texto en el chat.
+3. Si no hizo investigación, pregúntale: "¿Qué problema quieres resolver, o qué te interesa? Si no sabes, te propongo 3". Si no tiene, propón 3 problemas de **consumo diario** en salud y bienestar, cuidado personal o mascotas, cada uno en una línea, y deja que elija.
+
+Al terminar el Paso 2, **llena la plantilla `plantilla-investigacion-mercado.md`** que está junto a esta skill, sección por sección, mezclando lo que la persona encontró a mano con lo que encontraste tú, y guárdala como `contexto/01-investigacion-mercado.md`. Ese es su brief completo: lo leen las skills de marca, tienda y anuncios.
 
 ## Paso 2 · La investigación (la haces tú, sin preguntar)
 1. **La tendencia:** en Google Trends, primero en Estados Unidos y en inglés, si el interés sube o baja en 5 años (compara el último año con el primero, en porcentaje). Busca también los ingredientes o soluciones del problema y lo que más sube. Después mira su mercado (el latino en EE. UU. o su país).
