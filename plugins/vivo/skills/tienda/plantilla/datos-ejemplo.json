@@ -124,7 +124,24 @@
   "max": 17,
   "texto": "Pide hoy y te llega entre el"
  },
- "suscripcion": "⟳ Se renueva cada 30 días ($29.99 c/u) &nbsp;|&nbsp; Cancela cuando quieras",
+ "suscripcion": {
+  "descuento": 15,
+  "titulo": "Suscríbete y ahorra 15 %",
+  "insignia": "Lo más elegido",
+  "frecuencia": "Se envía cada {d} días",
+  "beneficios": [
+   "Envío gratis en cada entrega",
+   "Pastillero de regalo en tu primera caja",
+   "Pausa o cancela cuando quieras, con un mensaje"
+  ],
+  "una_vez": "Compra una vez",
+  "una_vez_sub": "Sin suscripción",
+  "boton": "Suscribirme",
+  "etiqueta_ahorro": "SUSCRIPCIÓN · Ahorras 15 %",
+  "nota": "⟳ Se renueva solo y sin permanencia. Te avisamos antes de cada envío.",
+  "texto_al_mes": "al mes",
+  "link_externo": ""
+ },
  "botones": {
   "agregar": "Agregar al carrito",
   "pruebalo": "Pruébalo sin riesgo",

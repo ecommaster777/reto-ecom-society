@@ -43,9 +43,9 @@ function render(root,D,opt){
   if(v)r=Object.assign({},o,{id:v.id,precio:fmt(v.p),antes:v.c>v.p?fmt(v.c):'',por_unidad:fmt(Math.round(v.p/u))+' '+(D.texto_por_unidad||'por unidad'),ahorro:v.c>v.p?(D.texto_ahorro||'Ahorra')+' '+fmt(v.c-v.p):''});
   if(!SO)return r;r=Object.assign({},r);const meses=o.meses||u;
   if(v){const sp=v.sp||[];const pl=sp[o.plan!=null?o.plan:Math.min(k,sp.length-1)];
-   if(pl&&pl.p!=null){r.sp_id=pl.id;r.sprecio=fmt(pl.p);r.smes=fmt(Math.round(pl.p/meses))}}
+   if(pl&&pl.p!=null){r.sp_id=pl.id;r.sprecio=fmt(pl.p);r.smes=fmt(Math.round(pl.p/meses));if(pl.n&&!o.frecuencia)r.spn=pl.n}}
   else{const n=o.precio_suscripcion?num(o.precio_suscripcion):num(o.precio)*(1-(SO.descuento||0)/100);r.sprecio=o.precio_suscripcion||como(o.precio,n);r.smes=como(o.precio,n/meses)}
-  r.slink=o.link_suscripcion||SO.link_externo||'';r.sfrec=o.frecuencia||(SO.frecuencia||'Se envía cada {d} días').replace('{d}',meses*30);
+  r.slink=o.link_suscripcion||SO.link_externo||'';r.sfrec=o.frecuencia||r.spn||(SO.frecuencia||'Se envía cada {d} días').replace('{d}',meses*30);
   return r});
  // la suscripción se ofrece si hay plan de venta (Shopify), link externo, o en el prototipo
  const HAYSUS=!!SO&&O.some(o=>o.sp_id||o.slink||!V);

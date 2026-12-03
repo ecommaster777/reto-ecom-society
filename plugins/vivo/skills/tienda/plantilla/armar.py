@@ -60,7 +60,7 @@ LIQUID_SECCION = """{%- comment -%} Página de producto del Reto. No editar: el 
 <script id="datos" type="application/json">{% render 'pdp-reto-datos' %}</script>
 <script>
 {%- assign pdp_spg = product.selling_plan_groups | first -%}
-window.PDP_VARIANTES=[{%- for v in product.variants -%}{"id":{{ v.id }},"p":{{ v.price }},"c":{{ v.compare_at_price | default: 0 }},"sp":[{%- if pdp_spg -%}{%- for plan in pdp_spg.selling_plans -%}{%- assign pdp_alp = 'null' -%}{%- for al in v.selling_plan_allocations -%}{%- if al.selling_plan.id == plan.id -%}{%- assign pdp_alp = al.price -%}{%- endif -%}{%- endfor -%}{"id":{{ plan.id }},"p":{{ pdp_alp }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}{%- endif -%}]}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}];
+window.PDP_VARIANTES=[{%- for v in product.variants -%}{"id":{{ v.id }},"p":{{ v.price }},"c":{{ v.compare_at_price | default: 0 }},"sp":[{%- if pdp_spg -%}{%- for plan in pdp_spg.selling_plans -%}{%- assign pdp_alp = 'null' -%}{%- for al in v.selling_plan_allocations -%}{%- if al.selling_plan.id == plan.id -%}{%- assign pdp_alp = al.price -%}{%- endif -%}{%- endfor -%}{"id":{{ plan.id }},"p":{{ pdp_alp }},"n":{{ plan.name | json }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}{%- endif -%}]}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}];
 window.PDP_MONEDA={{ cart.currency.iso_code | json }};
 </script>
 <script src="{{ 'pdp-reto.js' | asset_url }}" defer></script>
