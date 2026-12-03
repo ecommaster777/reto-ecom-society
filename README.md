@@ -36,3 +36,19 @@ claude plugin update reto@ecom-society
 ```
 
 Después vuelve a abrir Claude con `claude`.
+
+---
+
+# Taller en vivo · Tu primera venta por suscripción
+
+Abre Claude Code en tu carpeta `mi-tienda` y pega estos dos mensajes, uno a la vez:
+
+```
+/plugin marketplace add ecommaster777/reto-ecom-society
+```
+
+```
+/plugin install vivo@ecom-society
+```
+
+Cierra Claude con `/exit`, vuelve a abrirlo con `claude` y escribe `/vivo:herramientas`. Claude revisa qué te falta y te guía hasta dejar todo listo para el taller.

@@ -1,12 +1,21 @@
 {
   "name": "ecom-society",
-  "owner": { "name": "eCom Society" },
-  "metadata": { "description": "Kit del Reto de 4 días de eCom Society" },
+  "owner": {
+    "name": "eCom Society"
+  },
+  "metadata": {
+    "description": "Kit del Reto de 4 días de eCom Society"
+  },
   "plugins": [
     {
       "name": "reto",
       "source": "./plugins/reto",
       "description": "Las skills del Reto de 4 días: herramientas, producto, shopify, marca, copy, tienda y anuncios."
+    },
+    {
+      "name": "vivo",
+      "source": "./plugins/vivo",
+      "description": "Taller en vivo: tu primera venta por suscripción. Skills de herramientas, producto, marca, tienda, suscripción y anuncios."
     }
   ]
 }
