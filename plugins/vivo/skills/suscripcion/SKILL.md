@@ -27,15 +27,15 @@ Explícale primero, en 2 líneas: las apps de suscripción de Shopify solo cobra
    Que la instale desde la tienda de apps de Shopify (búsqueda "Loop Subscriptions" o "Shopify Subscriptions") y acepte los permisos.
 3. **Crea el plan.** Con Claude en Chrome en la app, o guiándola clic a clic:
    - Nombre visible: "Suscríbete y ahorra".
-   - Frecuencia: **cada 30 días** (o cada mes).
-   - Descuento: el porcentaje aprobado en `contexto/02` (entre 10 y 15 %).
+   - Frecuencia: **un plan por paquete, en el mismo orden de las ofertas de la página**: 1 unidad cada 30 días, 2 unidades cada 60 días y 3 unidades cada 90 días (así cada paquete dura lo que tarda en acabarse). Si la página vende solo 1 unidad, basta un plan cada 30 días. La página toma el plan 1 para el paquete 1, el 2 para el 2 y el 3 para el 3: si creas uno solo, todos los paquetes se enviarían cada 30 días.
+   - Descuento: el porcentaje aprobado en `contexto/02` (entre 10 y 15 %), igual en los 3 planes.
    - Productos: el producto de la tienda, con todas sus variantes.
    - Si la app lo permite, que la opción de suscripción aparezca **preseleccionada**.
 4. **Comprueba que el producto tiene el plan.** Corre
    `shopify store execute --store SU-TIENDA.myshopify.com --query 'query { products(first: 5) { nodes { title sellingPlanGroups(first: 5) { nodes { name sellingPlans(first: 5) { nodes { id name } } } } } } }'`
    Tiene que aparecer el plan dentro del producto. Anota el `id` del plan en `contexto/05-suscripcion.md`: la página lo usa para que el botón agregue la suscripción. Si la consulta da error de permisos, revísalo en el administrador: en la página del producto tiene que salir la sección "Opciones de compra" con el plan.
 5. **Conecta el plan con la página.** Corre la skill `/vivo:tienda` y pídele "conecta el plan de suscripción", para que vuelva a armar y subir la página con el plan.
-6. **Prueba el carrito.** Activa el modo de prueba de Shopify Payments (Configuración › Pagos › Shopify Payments › Administrar › Habilitar modo de prueba). Que haga una compra eligiendo la suscripción con la tarjeta de prueba `4242 4242 4242 4242`, cualquier fecha futura y cualquier CVV. En el checkout tiene que decir que se renueva cada 30 días. Revisa que el pedido llegue y que la suscripción aparezca en la app. **Después apaga el modo de prueba**, o no va a poder cobrar de verdad.
+6. **Prueba el carrito.** Activa el modo de prueba de Shopify Payments (Configuración › Pagos › Shopify Payments › Administrar › Habilitar modo de prueba). Que haga una compra eligiendo la suscripción con la tarjeta de prueba `4242 4242 4242 4242`, cualquier fecha futura y cualquier CVV. En el checkout tiene que decir cada cuánto se renueva (30, 60 o 90 días según el paquete). Revisa que el pedido llegue y que la suscripción aparezca en la app. **Después apaga el modo de prueba**, o no va a poder cobrar de verdad.
 
 ---
 
