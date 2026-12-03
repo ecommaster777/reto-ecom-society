@@ -1,0 +1,606 @@
+{
+ "nombre_campana": "ANDAR · Reto · Ventas",
+ "url": "https://andarwell.com/products/andar-equilibrio-urico",
+ "dominio": "andarwell.com",
+ "boton": "Comprar",
+ "moneda": "USD",
+ "presupuesto_diario": 30,
+ "cpa_max": 25.58,
+ "paises": [
+  "Estados Unidos",
+  "Canadá",
+  "Reino Unido",
+  "Australia",
+  "México",
+  "Chile",
+  "Perú",
+  "Ecuador",
+  "Costa Rica",
+  "Uruguay",
+  "Paraguay"
+ ],
+ "idioma_publico": "Español (todos)",
+ "edad": "30 a 65+",
+ "marca": {
+  "nombre": "ANDAR",
+  "logo": "../tienda/pagina/fotos/logo.png",
+  "logo_claro": "../tienda/pagina/fotos/logo-claro.png",
+  "producto_sin_fondo": "../tienda/pagina/fotos/frasco.png",
+  "colores": {
+   "principal": "#5E1424",
+   "acento": "#B42A3C",
+   "fresco": "#C8D64A",
+   "tinta": "#1A1315",
+   "fondo": "#F3EDE4",
+   "blanco": "#FFFDF9"
+  },
+  "fuentes": {
+   "titulos": "Bricolage Grotesque",
+   "textos": "DM Sans"
+  }
+ },
+ "conjuntos": [
+  {
+   "nombre": "1 · Las noches del ataque",
+   "angulo": "El dolor que llega de madrugada, como si el dedo gordo estuviera fracturado.",
+   "por_que": "Es el dolor que más se repite en lo que dice la gente (7 de cada 20 frases) y el más urgente: le pasa a casi todo el que vive con el ácido úrico alto.",
+   "anuncios": [
+    {
+     "id": "1A",
+     "formato": "Imagen nativa · post-it",
+     "pieza": {
+      "plantilla": "postit",
+      "fondo": "fuentes/noche.jpg",
+      "producto": false,
+      "lineas": [
+       "¿Por qué siempre de madrugada?",
+       "1. el cuerpo se *enfría*",
+       "2. horas *sin agua*",
+       "3. el pie, lo más frío"
+      ],
+      "ia": true
+     },
+     "texto_principal": "¿Por qué ese dolor en el dedo gordo llega casi siempre de madrugada y no a mediodía?\n\nNo es casualidad. Un estudio con más de 700 personas encontró que los ataques eran más del doble de probables de noche que de día.\n\nLa explicación tiene lógica: de noche el cuerpo se enfría, pasan 7 u 8 horas sin tomar agua y el pie es de las partes más frías del cuerpo. Con frío y con menos agua, el ácido úrico se cristaliza con más facilidad.\n\nPor eso quien lo ha vivido aprende a cuidarse de día: agua, una cena tranquila y una rutina de mañana. Muchos suman cereza ácida y semilla de apio, dos ingredientes que se usan para apoyar niveles saludables de ácido úrico.\n\nANDAR trae los dos en 2 cápsulas con el desayuno. Es un suplemento y no reemplaza un tratamiento médico.\n\nPruébalo 30 días: si no te convence, te devolvemos tu dinero.",
+     "titulo": "Por qué llega de madrugada",
+     "descripcion": "Garantía de 30 días",
+     "archivo": "imagenes/1A.png",
+     "conciencia": "frío",
+     "nivel": "Conoce el problema",
+     "entrada": "Curiosidad: por qué pasa"
+    },
+    {
+     "id": "1D",
+     "formato": "Video animado",
+     "video": "videos/1D.mp4",
+     "texto_principal": "3:12 de la madrugada. Ni la sábana se puede apoyar sobre el pie.\n\nÉl se sienta en el borde de la cama sin hacer ruido, para no despertar a nadie, y espera. Mañana tiene trabajo, el sábado tenía planes, y ahora lo único que piensa es cuánto va a durar esta vez.\n\nSi en tu casa alguien ha pasado una noche así, sabes que no se olvida.\n\nLo que casi nadie hace es cuidarse de día, cuando no duele: tomar agua, cuidar la cena y sumar ingredientes como la cereza ácida y la semilla de apio, que se usan para apoyar niveles saludables de ácido úrico.\n\nEso es ANDAR: los dos en 2 cápsulas con el desayuno. Un suplemento, no un medicamento.\n\nHoy llevas 3 frascos y pagas 2, con envío gratis y 30 días de garantía.",
+     "titulo": "La noche de las 3:12 a. m.",
+     "descripcion": "Lleva 3 y paga 2",
+     "archivo": "videos/1D.mp4",
+     "original": "videos/originales/1D-noche.mp4",
+     "edicion": {
+      "anexar": {
+       "video": "videos/originales/1D-manana.mp4",
+       "desde": 0,
+       "hasta": 5
+      },
+      "textos": [
+       {
+        "t0": 0,
+        "t1": 3.9,
+        "texto": "3:12 a. m., despierto otra vez",
+        "zona": "abajo",
+        "estilo": "titulo"
+       },
+       {
+        "t0": 4.0,
+        "t1": 6.6,
+        "texto": "Y de día, su rutina",
+        "zona": "centro",
+        "estilo": "titulo"
+       }
+      ],
+      "cierre": {
+       "t0": 6.6,
+       "texto": "Cereza ácida + semilla de apio",
+       "zona": "centro",
+       "sin_logo": true
+      }
+     },
+     "conciencia": "frío",
+     "nivel": "No sabe del problema",
+     "entrada": "Historia: una escena"
+    },
+    {
+     "id": "1C",
+     "formato": "Imagen de marca · editorial",
+     "pieza": {
+      "plantilla": "editorial",
+      "foto": "fuentes/cerezas-macro.jpg",
+      "kicker": "ANDAR · Equilibrio Úrico",
+      "titulo": "Lo mejor de la cereza ácida, *en 2 cápsulas*",
+      "pie": "Con semilla de apio. 2 cápsulas al día, con el desayuno.",
+      "ia": true
+     },
+     "texto_principal": "Hay una fruta que aparece una y otra vez cuando se habla de ácido úrico: la cereza ácida.\n\nNo es la cereza dulce del supermercado. Es una variedad roja oscura y muy ácida, llena de antocianinas (el pigmento que le da ese color), y es de los ingredientes naturales más estudiados por quienes cuidan el ácido úrico.\n\nEl problema es comerla: casi no se consigue fresca y el jugo trae mucha azúcar.\n\nANDAR la trae en cápsula, junto a la semilla de apio: 2 con el desayuno, sin azúcar y con la misma medida cada día.\n\nEl segundo frasco va a mitad de precio y con envío gratis.",
+     "titulo": "La cereza ácida, sin el azúcar",
+     "descripcion": "60 cápsulas · 1 mes",
+     "archivo": "imagenes/1C.png",
+     "conciencia": "tibio",
+     "nivel": "Conoce las soluciones",
+     "entrada": "Mecanismo: el ingrediente"
+    },
+    {
+     "id": "1E",
+     "formato": "Video UGC con IA",
+     "video": "videos/1E.mp4",
+     "texto_principal": "Quien ha sentido ese dolor de madrugada no busca más promesas: busca algo que pueda sostener todos los días.\n\nPor eso tanta gente arma su mañana con dos ingredientes, la cereza ácida y la semilla de apio. Se usan para apoyar niveles saludables de ácido úrico y no hay que preparar nada.\n\nANDAR los trae juntos en 2 cápsulas con el desayuno. Es un suplemento y no reemplaza un tratamiento médico.\n\nSi en 30 días no te convence, te devolvemos tu dinero.",
+     "titulo": "Una rutina que sí se sostiene",
+     "descripcion": "Garantía de 30 días",
+     "archivo": "videos/1E.mp4",
+     "original": "videos/originales/1E-corte.mp4",
+     "edicion": {
+      "aviso_ia": true,
+      "extender": 2.0,
+      "textos": [
+       {
+        "t0": 0.0,
+        "t1": 1.06,
+        "texto": "Quien ha sentido ese dolor",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 1.08,
+        "t1": 2.48,
+        "texto": "de madrugada en el dedo gordo,",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 2.52,
+        "t1": 3.8,
+        "texto": "sabe que no se olvida.",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 3.88,
+        "t1": 5.02,
+        "texto": "Por eso mucha gente suma",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 5.04,
+        "t1": 6.1,
+        "texto": "a su desayuno cereza ácida",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 6.14,
+        "t1": 6.98,
+        "texto": "y semilla de apio.",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 7.02,
+        "t1": 8.06,
+        "texto": "Dos ingredientes que se usan",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 8.08,
+        "t1": 9.28,
+        "texto": "para cuidar el ácido úrico,",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 9.26,
+        "t1": 11.32,
+        "texto": "ANDAR los trae en 2 cápsulas al día.",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 11.42,
+        "t1": 12.42,
+        "texto": "Es un suplemento",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       },
+       {
+        "t0": 12.46,
+        "t1": 13.82,
+        "texto": "y no reemplaza un tratamiento médico.",
+        "zona": "abajo",
+        "estilo": "subtitulo",
+        "alinear": "izquierda"
+       }
+      ],
+      "cierre": {
+       "t0": 13.82,
+       "texto": "30 días de garantía",
+       "zona": "abajo",
+       "alinear": "izquierda",
+       "sin_logo": true
+      }
+     },
+     "conciencia": "tibio",
+     "nivel": "Conoce las soluciones",
+     "entrada": "Recomendación: la rutina"
+    },
+    {
+     "id": "1B",
+     "formato": "Imagen UGC · unboxing",
+     "pieza": {
+      "plantilla": "ugc",
+      "foto": "fuentes/unboxing.jpg",
+      "burbujas": [
+       "Llegó lo de cada mañana"
+      ],
+      "estilo": "marcador",
+      "sello": "Garantía de 30 días"
+     },
+     "texto_principal": "¿Lo estabas pensando? Así llega ANDAR: 60 cápsulas de cereza ácida y semilla de apio, un mes completo de rutina.\n\nSi en 30 días no notas la diferencia, nos escribes por WhatsApp y te devolvemos tu dinero.\n\nLleva 2 frascos: el segundo va a mitad de precio y el envío es gratis.",
+     "titulo": "Pruébalo 30 días sin riesgo",
+     "descripcion": "Envío gratis desde 2 frascos",
+     "archivo": "imagenes/1B.png",
+     "conciencia": "caliente",
+     "nivel": "Conoce el producto",
+     "entrada": "Sin riesgo: la garantía"
+    }
+   ]
+  },
+  {
+   "nombre": "2 · Lo natural, en cápsula",
+   "angulo": "Quien prefiere algo natural para su rutina, porque las pastillas le caen pesadas.",
+   "por_que": "Es el segundo dolor que más se repite (6 de cada 20 frases) y el mercado más grande: casi todos ya probaron algo y buscan otra opción.",
+   "anuncios": [
+    {
+     "id": "2A",
+     "formato": "Imagen nativa · publicación",
+     "pieza": {
+      "plantilla": "post",
+      "texto": "¿Por qué tantas abuelas hervían semillas de apio cada mañana? Hoy esa misma semilla viene en cápsula, junto a la cereza ácida.",
+      "foto": "../tienda/pagina/fotos/capsulas-mano.jpg",
+      "ia": true
+     },
+     "texto_principal": "¿Por qué tantas abuelas hervían semillas de apio cada mañana?\n\nEn muchas casas de Latinoamérica era costumbre: un puñado de semillas, agua hirviendo, colar y tomarlo en ayunas. Lo hacían quienes cuidaban las articulaciones, mucho antes de que existieran los suplementos.\n\nHoy la semilla de apio sigue entre los ingredientes naturales más usados para apoyar niveles saludables de ácido úrico, casi siempre junto a la cereza ácida.\n\nLo que cambió es la forma: ya no hay que hervir, colar ni aguantar el sabor amargo. ANDAR trae las dos en 2 cápsulas con el desayuno.\n\nEs un suplemento y no reemplaza un tratamiento médico. Pruébalo 30 días, con envío gratis desde 2 frascos.",
+     "titulo": "Lo que hervían las abuelas",
+     "descripcion": "Ahora en 2 cápsulas",
+     "archivo": "imagenes/2A.png",
+     "conciencia": "frío",
+     "nivel": "No sabe del problema",
+     "entrada": "Dato curioso: la costumbre"
+    },
+    {
+     "id": "2B",
+     "formato": "Imagen UGC · desayuno",
+     "pieza": {
+      "plantilla": "ugc",
+      "foto": "fuentes/flatlay.jpg",
+      "burbujas": [
+       "Lo que sí va en el desayuno"
+      ],
+      "estilo": "pie",
+      "abajo": true
+     },
+     "texto_principal": "Le dijeron que dejara la carne roja, los mariscos, la cerveza y hasta las sardinas. Nadie le dijo qué sí podía poner en la mesa.\n\nPasa mucho: cuidar el ácido úrico se vuelve una lista de prohibiciones, y comer con la familia empieza a dar miedo.\n\nHay otra forma de verlo: además de lo que se quita, está lo que se suma. Agua durante el día, frutas como la cereza ácida y una semilla de toda la vida, la de apio.\n\nANDAR junta esas dos en 2 cápsulas con el desayuno, sin hervir nada y sin sabor. Es un suplemento y no reemplaza un tratamiento médico.\n\nSi en 30 días no te convence, te devolvemos tu dinero.",
+     "titulo": "No todo es lo que se quita",
+     "descripcion": "Lo que sí va en el desayuno",
+     "archivo": "imagenes/2B.png",
+     "conciencia": "frío",
+     "nivel": "Conoce el problema",
+     "entrada": "Problema: la lista de prohibidos"
+    },
+    {
+     "id": "2C",
+     "formato": "Imagen de marca · comparación",
+     "pieza": {
+      "plantilla": "comparacion",
+      "titulo": "Natural, *sin complicarte*",
+      "nuestro": [
+       "2 cápsulas con el desayuno",
+       "Sin sabor",
+       "La misma medida cada día",
+       "Un frasco te dura un mes"
+      ],
+      "nombre_otro": "El té de semillas",
+      "foto_otro": "../tienda/pagina/fotos/semillas.jpg",
+      "otro": [
+       "Hervir y colar cada día",
+       "Sabor amargo",
+       "Medida a ojo",
+       "Hay que prepararlo siempre"
+      ],
+      "nota": "Suplemento alimenticio. No reemplaza un tratamiento médico."
+     },
+     "texto_principal": "Hervir semillas, colarlas y tomarse un té amargo todos los días cansa a cualquiera.\n\nANDAR trae cereza ácida y semilla de apio en 2 cápsulas sin sabor, con la misma medida cada mañana.\n\nLleva 2 frascos y el envío es gratis.",
+     "titulo": "Natural, sin complicarte",
+     "descripcion": "2 cápsulas al día",
+     "archivo": "imagenes/2C.png",
+     "conciencia": "tibio",
+     "nivel": "Conoce las soluciones",
+     "entrada": "Comparación: el té de semillas"
+    },
+    {
+     "id": "2D",
+     "formato": "Video animado",
+     "video": "videos/2D.mp4",
+     "texto_principal": "¿El té de semillas de apio, amargo y cada mañana? Es una costumbre de años, pero pocos la aguantan más de una semana: hay que hervir, colar y adivinar la medida.\n\nANDAR trae la semilla de apio y la cereza ácida en cápsulas sin sabor, con la misma medida todos los días. Un suplemento natural para el desayuno.\n\nPruébalo 30 días sin riesgo.",
+     "titulo": "Semilla de apio + cereza ácida",
+     "descripcion": "2 cápsulas al día",
+     "archivo": "videos/2D.mp4",
+     "original": "videos/originales/2D-papel.mp4",
+     "edicion": {
+      "recorte": [
+       0,
+       4.6
+      ],
+      "extender": 1.2,
+      "textos": [
+       {
+        "t0": 0,
+        "t1": 2.3,
+        "texto": "¿El té de apio amargo?",
+        "zona": "arriba",
+        "estilo": "titulo"
+       },
+       {
+        "t0": 2.3,
+        "t1": 4.4,
+        "texto": "Hay otra forma",
+        "zona": "arriba",
+        "estilo": "titulo"
+       }
+      ],
+      "cierre": {
+       "t0": 4.4,
+       "texto": "2 cápsulas, sin sabor",
+       "zona": "arriba"
+      }
+     },
+     "conciencia": "tibio",
+     "nivel": "Conoce las soluciones",
+     "entrada": "Objeción: el sabor y el trabajo"
+    },
+    {
+     "id": "2E",
+     "formato": "Video de producto",
+     "video": "videos/2E.mp4",
+     "texto_principal": "Un vaso de agua, 2 cápsulas y listo: así de rápido es ANDAR.\n\nCereza ácida y semilla de apio para apoyar niveles saludables de ácido úrico, sin preparar nada. Un frasco te dura un mes.\n\nCon 2 frascos el envío es gratis; con 3, uno es gratis y te llevas un pastillero de viaje.",
+     "titulo": "Cuidarte te lleva 10 segundos",
+     "descripcion": "Garantía de 30 días",
+     "archivo": "videos/2E.mp4",
+     "original": "videos/originales/2E.mp4",
+     "edicion": {
+      "textos": [
+       {
+        "t0": 0,
+        "t1": 2.4,
+        "texto": "Lo natural, en 10 segundos",
+        "zona": "abajo",
+        "estilo": "titulo"
+       },
+       {
+        "t0": 2.4,
+        "t1": 4.8,
+        "texto": "un vaso de agua y 2 cápsulas",
+        "zona": "abajo",
+        "estilo": "titulo"
+       }
+      ],
+      "cierre": {
+       "t0": 4.8,
+       "texto": "Envío gratis desde 2 frascos",
+       "zona": "abajo",
+       "sin_logo": false
+      },
+      "recorte": [
+       0,
+       5.8
+      ],
+      "aviso_ia": true
+     },
+     "conciencia": "caliente",
+     "nivel": "Conoce el producto",
+     "entrada": "Oferta: lo fácil que es"
+    }
+   ]
+  },
+  {
+   "nombre": "3 · Los planes de siempre",
+   "angulo": "Quien quiere seguir caminando, jugando y comiendo con la familia como siempre.",
+   "por_que": "Es el deseo que más se repite: habla de lo que la gente quiere seguir haciendo, no solo del dolor. Llega a quien todavía no está en crisis.",
+   "anuncios": [
+    {
+     "id": "3B",
+     "formato": "Imagen UGC · la mesa del domingo",
+     "pieza": {
+      "plantilla": "ugc",
+      "foto": "../tienda/pagina/fotos/cena-familia.jpg",
+      "burbujas": [
+       "Hay domingos",
+       "que no se cambian por nada"
+      ]
+     },
+     "texto_principal": "Hay domingos que no se cambian por nada: la mesa larga, la comida de la abuela, la sobremesa que se alarga hasta la tarde.\n\nPor eso duele cuando alguien de la familia empieza a decir \"yo mejor no como eso\" o \"este domingo no voy\". Muchas veces detrás hay una noche difícil o una semana con el pie adolorido.\n\nCuidarse para esos domingos empieza el lunes: agua todos los días, menos excesos y una rutina de mañana. Muchos suman cereza ácida y semilla de apio, dos ingredientes que se usan para apoyar niveles saludables de ácido úrico.\n\nANDAR los trae en 2 cápsulas con el desayuno. Un suplemento para el cuidado diario, no un medicamento.\n\nSi en 30 días no te convence, te devolvemos tu dinero.",
+     "titulo": "Los domingos de la familia",
+     "descripcion": "60 cápsulas · 1 mes",
+     "archivo": "imagenes/3B.png",
+     "conciencia": "frío",
+     "nivel": "No sabe del problema",
+     "entrada": "Emoción: la mesa del domingo"
+    },
+    {
+     "id": "3D",
+     "formato": "Video animado",
+     "video": "videos/3D.mp4",
+     "texto_principal": "Mateo tiene 8 años y cada sábado hace la misma pregunta: \"¿Abuelo, vamos a jugar?\"\n\nPara muchos abuelos esa pregunta pesa. Hay sábados en que el pie no deja, o en que la noche anterior fue larga. Y un niño de 8 años no entiende de ácido úrico: entiende si el abuelo baja o no a la cancha.\n\nPor eso el cuidado no puede ser solo de los días malos. Es de todos los días: agua, una cena tranquila el viernes y una rutina de mañana que se sostenga.\n\nPara esa rutina existe ANDAR: cereza ácida y semilla de apio en 2 cápsulas con el desayuno. Es un suplemento y no reemplaza un tratamiento médico.\n\nLleva 3 y paga 2, con envío gratis y 30 días de garantía.",
+     "titulo": "¿Abuelo, vamos a jugar?",
+     "descripcion": "Cereza ácida + semilla de apio",
+     "archivo": "videos/3D.mp4",
+     "original": "videos/originales/3D-acuarela.mp4",
+     "edicion": {
+      "textos": [
+       {
+        "t0": 0,
+        "t1": 2.8,
+        "texto": "¿Abuelo, vamos a jugar?",
+        "zona": "arriba",
+        "estilo": "titulo"
+       },
+       {
+        "t0": 2.8,
+        "t1": 4.6,
+        "texto": "El cuidado es de todos los días",
+        "zona": "arriba",
+        "estilo": "titulo"
+       }
+      ],
+      "cierre": {
+       "t0": 4.6,
+       "texto": "Lleva 3 y paga 2 · Envío gratis",
+       "zona": "arriba"
+      }
+     },
+     "conciencia": "frío",
+     "nivel": "No sabe del problema",
+     "entrada": "Historia: la pregunta del nieto"
+    },
+    {
+     "id": "3A",
+     "formato": "Imagen nativa · calendario",
+     "pieza": {
+      "plantilla": "calendario",
+      "mes": "Noviembre",
+      "sub": "Esta semana",
+      "dias": [
+       {
+        "dia": "Sáb",
+        "num": "21",
+        "eventos": [
+         {
+          "texto": "Fútbol con Mateo",
+          "hora": "9:00 a. m.",
+          "color": "c2"
+         },
+         {
+          "texto": "Caminata al parque",
+          "hora": "5:00 p. m.",
+          "color": "c1"
+         }
+        ]
+       },
+       {
+        "dia": "Dom",
+        "num": "22",
+        "eventos": [
+         {
+          "texto": "Comida con toda la familia",
+          "hora": "1:00 p. m.",
+          "color": "c3"
+         }
+        ]
+       },
+       {
+        "dia": "Diario",
+        "num": "☀︎",
+        "eventos": [
+         {
+          "texto": "2 cápsulas de ANDAR con el desayuno",
+          "hora": "7:00 a. m.",
+          "color": "c4"
+         }
+        ]
+       }
+      ],
+      "producto": true
+     },
+     "texto_principal": "La mayoría solo se acuerda del ácido úrico el día que el pie duele. Y ese día ya no hay plan que aguante.\n\nHay otra forma de verlo: un cuidado pequeño todos los días, como cualquier otro pendiente de la agenda. Agua, una buena cena y 2 cápsulas de cereza ácida y semilla de apio con el desayuno.\n\nAsí es ANDAR, un suplemento para el cuidado diario. Lleva 3 y paga 2, con envío gratis.",
+     "titulo": "Cuidarse también es hacer planes",
+     "descripcion": "Apoyo diario con cereza ácida",
+     "archivo": "imagenes/3A.png",
+     "conciencia": "tibio",
+     "nivel": "Conoce las soluciones",
+     "entrada": "Nueva forma de verlo: cada día"
+    },
+    {
+     "id": "3E",
+     "formato": "Video de producto",
+     "video": "videos/3E.mp4",
+     "texto_principal": "El bolso del domingo ya está listo: los zapatos, la toalla, el agua y ANDAR.\n\nCereza ácida y semilla de apio en 2 cápsulas con el desayuno, para seguir con los planes de siempre.\n\nLleva 3 y paga 2. Si en 30 días no te convence, te devolvemos tu dinero.",
+     "titulo": "El bolso del domingo, listo",
+     "descripcion": "Garantía de 30 días",
+     "archivo": "videos/3E.mp4",
+     "original": "videos/originales/3E-maleta.mp4",
+     "edicion": {
+      "recorte": [
+       0,
+       2.9
+      ],
+      "extender": 2.0,
+      "aviso_ia": true,
+      "textos": [
+       {
+        "t0": 0,
+        "t1": 1.5,
+        "texto": "El bolso del domingo",
+        "zona": "arriba",
+        "estilo": "titulo"
+       },
+       {
+        "t0": 1.5,
+        "t1": 2.9,
+        "texto": "zapatos, toalla, agua y ANDAR",
+        "zona": "arriba",
+        "estilo": "titulo"
+       }
+      ],
+      "cierre": {
+       "t0": 2.9,
+       "texto": "Lleva 3 y paga 2",
+       "zona": "arriba"
+      }
+     },
+     "conciencia": "tibio",
+     "nivel": "Conoce las soluciones",
+     "entrada": "El producto en la rutina"
+    },
+    {
+     "id": "3C",
+     "formato": "Imagen de marca · oferta",
+     "pieza": {
+      "plantilla": "oferta",
+      "titulo": "3 meses de rutina, *el tercero gratis*",
+      "precio": "Lleva 3, paga 2",
+      "antes": "",
+      "sub": "Envío gratis · Pastillero de regalo · Garantía de 30 días",
+      "boton": "Pídelo hoy"
+     },
+     "texto_principal": "Un mes de cápsulas es un comienzo, tres meses ya es una rutina.\n\nLleva 3 frascos de ANDAR, con cereza ácida y semilla de apio, y paga 2.\n\nEnvío gratis, pastillero de regalo y 30 días de garantía.",
+     "titulo": "3 meses de rutina, el tercero gratis",
+     "descripcion": "Envío gratis + pastillero",
+     "archivo": "imagenes/3C.png",
+     "conciencia": "caliente",
+     "nivel": "Conoce el producto",
+     "entrada": "Oferta: el paquete"
+    }
+   ]
+  }
+ ]
+}
