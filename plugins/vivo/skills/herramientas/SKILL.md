@@ -34,6 +34,7 @@ Acompañas a una persona a dejar **todo listo antes del taller en vivo** "Tu pri
 4. Si `contexto/00-perfil.md` está vacío, pregúntale **una por una** y guárdalo: nombre, país desde donde vende, si ya vendió por internet (y qué), cuánto piensa destinar a anuncios y **si tiene una LLC en Estados Unidos o vive en México, Estados Unidos o España** (`Ruta: A` si es sí, `Ruta: B` si es no).
 
 ## Paso 1 · Los programas (los instalas tú)
+0. **El plan de Claude:** para el taller el mínimo es el plan **Max**, porque se usa durante horas seguidas. Si tiene Pro, dile que lo suba en https://claude.ai/settings/billing antes del viernes.
 Revisa cada uno y, si falta, instálalo tú pidiéndole permiso en una línea:
 1. **Node.js** (`node --version`). Mac: `brew install node` si hay Homebrew; si no, que lo baje de https://nodejs.org (botón LTS) y vuelva a abrir la terminal. Windows: `winget install OpenJS.NodeJS.LTS` y cerrar y abrir PowerShell y Claude.
 2. **Shopify CLI** (`shopify version`). Si falta: `npm install -g @shopify/cli@latest`.
