@@ -4,13 +4,13 @@
     "name": "eCom Society"
   },
   "metadata": {
-    "description": "Kit del Reto de 4 días de eCom Society"
+    "description": "Kit del Reto de 3 días de eCom Society"
   },
   "plugins": [
     {
       "name": "reto",
       "source": "./plugins/reto",
-      "description": "Las skills del Reto de 4 días: herramientas, producto, shopify, marca, copy, tienda y anuncios."
+      "description": "Las skills del Reto de 3 días: herramientas, producto, shopify, marca, copy, tienda y anuncios."
     },
     {
       "name": "vivo",

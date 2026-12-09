@@ -1,6 +1,6 @@
 ---
 name: copy
-description: Escribe y pule el copy de la marca del Reto de 4 días de eCom Society (página de producto, anuncios, correos o cualquier texto de venta) a partir de todo lo que hay en la carpeta de contexto, con la marca hablándole a su cliente en sus propias palabras. Úsala cuando la persona escriba "copy", "reto-copy", "textos", "escríbeme", "mejora este texto" o "pule el copy", y siempre que la skill tienda o anuncios necesiten textos.
+description: Escribe y pule el copy de la marca del Reto de 3 días de eCom Society (página de producto, anuncios, correos o cualquier texto de venta) a partir de todo lo que hay en la carpeta de contexto, con la marca hablándole a su cliente en sus propias palabras. Úsala cuando la persona escriba "copy", "reto-copy", "textos", "escríbeme", "mejora este texto" o "pule el copy", y siempre que la skill tienda o anuncios necesiten textos.
 ---
 
 # Copy del reto

@@ -1,6 +1,6 @@
 ---
 name: shopify
-description: Abre y deja configurada la tienda de Shopify del Reto de 4 días de eCom Society. Conecta Shopify con Claude Code por la CLI y hace el setup básico (políticas, páginas, menú, envío, checkout y la guía de la pasarela de pago según el país). Úsala cuando la persona escriba "shopify", "reto-shopify", "abrir mi tienda", "conectar Shopify", "configurar mi tienda", "pasarela" o "cobrar", o al empezar la clase del jueves.
+description: Abre y deja configurada la tienda de Shopify del Reto de 3 días de eCom Society. Conecta Shopify con Claude Code por la CLI y hace el setup básico (políticas, páginas, menú, envío, checkout y la guía de la pasarela de pago según el país). Úsala cuando la persona escriba "shopify", "reto-shopify", "abrir mi tienda", "conectar Shopify", "configurar mi tienda", "pasarela" o "cobrar", o al empezar la clase del jueves.
 ---
 
 # Shopify del reto

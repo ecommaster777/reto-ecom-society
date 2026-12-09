@@ -1,6 +1,6 @@
 ---
 name: marca
-description: Crea la marca del producto del Reto de 4 días de eCom Society antes de montar la tienda: concepto, nombre con dominio disponible, paleta, tipografía, logo, etiqueta (si es un consumible) y mockup del producto con Higgsfield. Úsala cuando la persona escriba "marca", "reto-marca", "nombre", "logo", "colores", "etiqueta", "label" o "mockup", o después de la skill shopify.
+description: Crea la marca del producto del Reto de 3 días de eCom Society antes de montar la tienda: concepto, nombre con dominio disponible, paleta, tipografía, logo, etiqueta (si es un consumible) y mockup del producto con Higgsfield. Úsala cuando la persona escriba "marca", "reto-marca", "nombre", "logo", "colores", "etiqueta", "label" o "mockup", o después de la skill shopify.
 ---
 
 # Marca del reto

@@ -1,6 +1,6 @@
 ---
 name: anuncios
-description: Hace los anuncios del Reto de 4 días de eCom Society y deja la campaña lista para montar a mano en Meta. Elige los 3 ángulos con más urgencia y más mercado, arma 3 conjuntos con 5 anuncios cada uno en formatos distintos (imagen nativa, imagen UGC, imagen de beneficios, comparación u oferta, video animado y video UGC con IA o de producto) y 3 temperaturas (2 anuncios fríos de respuesta directa, 2 tibios y 1 caliente), con sus textos, los videos editados en la zona segura de Reels y la guía de la campaña. Úsala cuando la persona escriba "anuncios", "reto-anuncios", "creativos", "campaña" o "ads", o en la clase del viernes.
+description: Hace los anuncios del Reto de 3 días de eCom Society y deja la campaña lista para montar a mano en Meta. Elige los 3 ángulos con más urgencia y más mercado, arma 3 conjuntos con 5 anuncios cada uno en formatos distintos (imagen nativa, imagen UGC, imagen de beneficios, comparación u oferta, video animado y video UGC con IA o de producto) y 3 temperaturas (2 anuncios fríos de respuesta directa, 2 tibios y 1 caliente), con sus textos, los videos editados en la zona segura de Reels y la guía de la campaña. Úsala cuando la persona escriba "anuncios", "reto-anuncios", "creativos", "campaña" o "ads", o en la clase del viernes.
 ---
 
 # Anuncios del reto

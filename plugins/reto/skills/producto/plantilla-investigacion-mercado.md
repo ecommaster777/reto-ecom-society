@@ -49,19 +49,24 @@ Activos hace más de 30 días.
 - Google Trends o Glimpse en [país], últimos 12 meses: [sube, estable o baja]
 - Temporada: [si tiene meses fuertes]
 
-## 9. Los 4 criterios del problema
-| Criterio | ¿Cumple? | La evidencia |
+## 9. Los 5 filtros de demanda
+| Filtro | ¿Cumple? | La evidencia |
 |---|---|---|
-| Está creciendo | [sí / no / no lo pude comprobar] | [keyword, tendencia y link] |
-| Es grande | [ ] | [marcas y anuncios que lo atacan] |
-| Es urgente | [ ] | [frase textual que lo muestra] |
-| Ya pagan por resolverlo | [ ] | [tiendas y anuncios con más de 30 días] |
+| 1. Keyword que crece en Exploding Topics | [sí / no / no lo pude comprobar] | [keyword y link] |
+| 2. Google: 30.000+ búsquedas al mes | [ ] | [volumen y fuente] |
+| 3. Cuánta gente lo tiene (y es urgente) | [ ] | [dato, fuente y frase textual] |
+| 4. Amazon: competidores con 5.000+ compras | [ ] | [producto y link] |
+| 5. Meta: competidores con anuncios de 30+ días | [ ] | [tiendas y links] |
 
-## 10. Los productos recomendados
-(El miércoles: qué es, por qué resuelve el dolor, quién lo vende y a qué precio. El jueves se llenan el costo y las veces.)
-| Producto | Por qué resuelve el dolor | Quién lo vende y a qué precio | Costo de referencia (jueves) | Veces (jueves) |
-|---|---|---|---|---|
-| [producto] | [una frase] | [marca, precio y link] | pendiente: jueves | pendiente: jueves |
+## 10. La mejor solución y los productos recomendados
+**La causa raíz del problema:** [una frase]
+**La mejor solución a la raíz:** [ingredientes o mecanismo, con evidencia]
+**Formatos e ingredientes saturados:** [lo que venden todos los competidores grandes]
+**Alternativa con menos competencia:** [otro formato u otro ingrediente]
+
+| Producto | Por qué resuelve la raíz | Link de AliExpress | Precio de los top competidores (1 y paquete) | Margen estimado (60 %+) | ¿Competitivo? |
+|---|---|---|---|---|---|
+| [producto] | [una frase] | [link] | [marca, precios y link] | [%] | [sí / no y por qué] |
 
 ## 11. Lo que no pude comprobar
 - [dato pendiente y por qué]

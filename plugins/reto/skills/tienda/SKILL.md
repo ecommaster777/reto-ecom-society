@@ -1,6 +1,6 @@
 ---
 name: tienda
-description: Monta la página de producto del Reto de 4 días de eCom Society con una plantilla fija, copiada bloque por bloque de una de las páginas de suplementos que más venden en Estados Unidos. La persona aprueba 4 pasos (estructura, copy, prototipo con fotos de Higgsfield y la página publicada en Shopify). Úsala cuando la persona escriba "tienda", "reto-tienda", "página de producto", "montar mi tienda", "prototipo" o "subir a Shopify", o después de la skill marca.
+description: Monta la página de producto del Reto de 3 días de eCom Society con una plantilla fija, copiada bloque por bloque de una de las páginas de suplementos que más venden en Estados Unidos. La persona aprueba 4 pasos (estructura, copy, prototipo con fotos de Higgsfield y la página publicada en Shopify). Úsala cuando la persona escriba "tienda", "reto-tienda", "página de producto", "montar mi tienda", "prototipo" o "subir a Shopify", o después de la skill marca.
 ---
 
 # Tienda del reto
