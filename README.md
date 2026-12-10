@@ -37,27 +37,13 @@ claude plugin update reto@ecom-society
 
 Después vuelve a abrir Claude con `claude`.
 
----
+### ¿Te aparecen skills que empiezan por `/vivo:`?
 
-# Taller en vivo · Tu primera venta por suscripción
-
-Abre Claude Code en tu carpeta `mi-tienda` y pega estos dos mensajes, uno a la vez:
+Son de otro taller y no son del reto. Sal de Claude con `/exit` y en la terminal escribe:
 
 ```
-/plugin marketplace add ecommaster777/reto-ecom-society
+claude plugin uninstall vivo@ecom-society
+claude plugin marketplace update ecom-society
 ```
 
-```
-/plugin install vivo@ecom-society
-```
-
-Cierra Claude con `/exit`, vuelve a abrirlo con `claude` y escribe `/vivo:herramientas`. Claude revisa qué te falta y te guía hasta dejar todo listo para el taller.
-
-| Skill | Paso del taller | Cómo se usa |
-|---|---|---|
-| Herramientas | Antes del taller | `/vivo:herramientas` |
-| Producto | Paso 1 · tu producto recurrente | `/vivo:producto` |
-| Marca | Paso 2 · tu marca | `/vivo:marca` |
-| Tienda | Paso 3 · tu página de suscripción | `/vivo:tienda` |
-| Suscripción | Paso 3 · tu cobro cada mes | `/vivo:suscripcion` |
-| Anuncios | Paso 4 · tus anuncios y tu campaña | `/vivo:anuncios` |
+Después vuelve a abrir Claude con `claude`. Solo te quedan las del reto: `/reto:`.
